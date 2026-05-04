@@ -5,15 +5,14 @@
 # **About Me** <h1>
 * Data Scientist
 * Experience in **polymer, chemicals analyses and oil control**.
-* 
+* Intermediate English
+  
+##
+# **Contacts** <h1>
+* Linkedln: www.linkedin.com/in/alexandre-oliveira
+* Mail: <alexandre.oliv017@gmail.com>
 
-
-
-
-
-
-
-
+##
  ### Main skills:
  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)&nbsp; ![SQL](https://img.shields.io/badge/-SQL-0D1117?style=for-the-badge&logo=sql&labelColor=0D1117)&nbsp;![Power-BI](https://img.shields.io/badge/PowerBI-%23FFFF00) ![Machine-learning](https://img.shields.io/badge/Machine%20learning-%23FFA500)
 
